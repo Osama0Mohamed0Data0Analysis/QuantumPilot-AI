@@ -1,3 +1,5 @@
+This is a team project.
+
 # QuantumPilot AI
 
 **AI Orchestration Platform for Quantum Computing**  
